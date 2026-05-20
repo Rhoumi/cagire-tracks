@@ -1,0 +1,8399 @@
+{
+  "version": 1,
+  "banks": [
+    {
+      "patterns": [
+        {
+          "steps": [
+            {
+              "i": 0,
+              "script": "kick snare hat rim tom cymbal 2 5 2 cycle cycle sound\n;;0 1.0 rand timbre \n0 1.0 rand morph ;;0 1.0 rand harmonics \n0.5 1.0 rand wave\n0.015 verb\n[ 0.05 0.8 ] cycle attack\n1 verbdiff\n0.0 1.0 rand verbpredelay\n0.25 gain\n."
+            },
+            {
+              "i": 2,
+              "source": 0
+            },
+            {
+              "i": 4,
+              "source": 0
+            },
+            {
+              "i": 6,
+              "source": 0
+            },
+            {
+              "i": 8,
+              "source": 0
+            },
+            {
+              "i": 10,
+              "source": 0
+            },
+            {
+              "i": 12,
+              "source": 0
+            },
+            {
+              "i": 14,
+              "source": 0
+            }
+          ],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ],
+          "name": "cucu"
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    },
+    {
+      "patterns": [
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        },
+        {
+          "steps": [],
+          "length": 16,
+          "speed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": null
+    }
+  ],
+  "sample_paths": [],
+  "tempo": 120.0,
+  "playing_patterns": [
+    [
+      0,
+      0
+    ]
+  ]
+}
